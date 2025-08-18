@@ -1,0 +1,6 @@
+# Allow all web crawlers
+User-agent: *
+Allow: /
+
+# Specify sitemap location
+Sitemap: https://imphnen-lp.vercel.app/sitemap.xml
